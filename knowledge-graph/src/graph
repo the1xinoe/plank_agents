@@ -1,0 +1,11 @@
+#!/bin/bash
+# Memory graph query shortcut
+# Usage: graph "Jude"          — search for a node
+#        graph --path A B      — find connections between A and B
+#        graph --stats         — graph statistics
+#        graph --type person   — list all people
+#        graph --relation uses — list all "uses" edges
+#        graph --recent 7      — nodes seen in last 7 days
+#        graph --dump          — full graph JSON
+cd /home/jude/.openclaw/workspace
+exec python3 skills/memory-graph/query.py "$@"
